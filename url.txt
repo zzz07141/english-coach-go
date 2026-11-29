@@ -1,1 +1,1 @@
-https://mesh-parliamentary-meaning-housewares.trycloudflare.com
+https://api.trycloudflare.com
