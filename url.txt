@@ -1,1 +1,1 @@
-https://smith-aimed-refer-detailed.trycloudflare.com
+https://api.trycloudflare.com
