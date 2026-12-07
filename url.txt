@@ -1,1 +1,1 @@
-https://purposes-knitting-coast-chairs.trycloudflare.com
+https://api.trycloudflare.com
