@@ -1,1 +1,1 @@
-https://navigate-departments-diagnosis-los.trycloudflare.com
+https://api.trycloudflare.com
