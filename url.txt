@@ -1,1 +1,1 @@
-https://federal-newly-blogging-know.trycloudflare.com
+https://api.trycloudflare.com
