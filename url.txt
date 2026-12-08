@@ -1,1 +1,1 @@
-https://undo-marked-aquatic-otherwise.trycloudflare.com
+https://api.trycloudflare.com
