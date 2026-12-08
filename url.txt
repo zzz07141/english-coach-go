@@ -1,1 +1,1 @@
-https://cats-basketball-lyric-medium.trycloudflare.com
+https://api.trycloudflare.com
