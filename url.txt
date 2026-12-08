@@ -1,1 +1,1 @@
-https://layer-quantities-reaches-allocation.trycloudflare.com
+https://api.trycloudflare.com
