@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://careful-min-amend-advertisers.trycloudflare.com
