@@ -1,1 +1,1 @@
-https://electric-arrested-chassis-higher.trycloudflare.com
+https://api.trycloudflare.com
