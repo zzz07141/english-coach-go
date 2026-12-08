@@ -1,1 +1,1 @@
-https://sum-childhood-fig-customize.trycloudflare.com
+https://api.trycloudflare.com
