@@ -1,1 +1,1 @@
-https://publish-remains-reload-tcp.trycloudflare.com
+https://api.trycloudflare.com
