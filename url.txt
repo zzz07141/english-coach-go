@@ -1,1 +1,1 @@
-https://vessels-enemies-evans-than.trycloudflare.com
+https://api.trycloudflare.com
