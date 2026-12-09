@@ -1,1 +1,1 @@
-https://server-fingers-issn-statement.trycloudflare.com
+https://api.trycloudflare.com
