@@ -1,1 +1,1 @@
-https://screw-diary-herein-temple.trycloudflare.com
+https://api.trycloudflare.com
