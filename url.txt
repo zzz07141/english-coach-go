@@ -1,1 +1,1 @@
-https://subdivision-intensive-manuals-resident.trycloudflare.com
+https://api.trycloudflare.com
