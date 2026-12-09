@@ -1,1 +1,1 @@
-https://preferences-isbn-appear-targets.trycloudflare.com
+https://api.trycloudflare.com
