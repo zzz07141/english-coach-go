@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://translator-kent-watches-bill.trycloudflare.com
