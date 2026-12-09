@@ -1,1 +1,1 @@
-https://sur-header-gods-selling.trycloudflare.com
+https://api.trycloudflare.com
