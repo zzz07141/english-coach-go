@@ -1,1 +1,1 @@
-https://volunteer-cinema-orange-simulations.trycloudflare.com
+https://api.trycloudflare.com
