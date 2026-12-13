@@ -1,1 +1,1 @@
-https://earth-stood-disc-mom.trycloudflare.com
+https://api.trycloudflare.com
