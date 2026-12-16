@@ -1,1 +1,1 @@
-https://infectious-targeted-ata-brochure.trycloudflare.com
+https://api.trycloudflare.com
