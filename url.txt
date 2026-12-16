@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://dial-necklace-details-sci.trycloudflare.com
