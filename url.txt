@@ -1,1 +1,1 @@
-https://commit-console-emotions-affairs.trycloudflare.com
+https://api.trycloudflare.com
