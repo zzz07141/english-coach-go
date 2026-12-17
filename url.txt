@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://liked-recipe-synthesis-sleeps.trycloudflare.com
