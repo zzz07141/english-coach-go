@@ -1,1 +1,1 @@
-https://therapy-been-limits-reprints.trycloudflare.com
+https://api.trycloudflare.com
