@@ -1,1 +1,1 @@
-https://prostores-formation-battle-reload.trycloudflare.com
+https://api.trycloudflare.com
