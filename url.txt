@@ -1,1 +1,1 @@
-https://effects-carol-miles-miles.trycloudflare.com
+https://api.trycloudflare.com
