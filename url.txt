@@ -1,1 +1,1 @@
-https://require-designs-equilibrium-wholesale.trycloudflare.com
+https://api.trycloudflare.com
