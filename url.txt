@@ -1,1 +1,1 @@
-https://experiences-tracked-emotions-club.trycloudflare.com
+https://api.trycloudflare.com
