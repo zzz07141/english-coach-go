@@ -1,1 +1,1 @@
-https://convenient-thinking-trio-install.trycloudflare.com
+https://api.trycloudflare.com
